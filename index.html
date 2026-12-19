@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>your chat - ダウンロード＆公式案内</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 100%);
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 20px 15px 50px;
+    }
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .hero-card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      margin-bottom: 20px;
+    }
+    #app-icon-img {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 6px 15px rgba(52, 152, 219, 0.3);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: #64748b;
+      margin-bottom: 22px;
+    }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #3498db, #2ecc71);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      padding: 15px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(46, 204, 113, 0.3);
+      margin-bottom: 12px;
+    }
+    .btn-secondary {
+      display: block;
+      width: 100%;
+      background: #f1f5f9;
+      color: #334155;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid #cbd5e1;
+      cursor: pointer;
+    }
+    .section-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 22px 18px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 17px;
+      color: #0f172a;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .step-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 14px;
+    }
+    .step-list li {
+      background: #f8fafc;
+      padding: 12px;
+      border-radius: 12px;
+      border-left: 4px solid #3498db;
+    }
+    .step-num {
+      font-weight: bold;
+      color: #3498db;
+      margin-right: 4px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .feature-item {
+      background: #f8fafc;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: bold;
+      color: #334155;
+    }
+    .qr-box {
+      text-align: center;
+      margin-top: 10px;
+    }
+    #qr-img {
+      width: 150px;
+      height: 150px;
+      border: 4px solid #f1f5f9;
+      border-radius: 12px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #94a3b8;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- メイン紹介カード -->
+    <div class="hero-card">
+      <img id="app-icon-img" src="" alt="your chat icon">
+      <h1>your chat</h1>
+      <p class="subtitle">インストール不要・登録なしで今すぐ話せる<br>シンプル＆高機能リアルタイムチャット</p>
+
+      <!-- 同じフォルダの index.html を開くボタン -->
+      <a href="index.html" class="btn-primary">💬 チャットを開く（Web版）</a>
+
+      <!-- index.html をファイルとしてダウンロードするボタン -->
+      <a href="index.html" download="your-chat.html" class="btn-secondary">⬇️ HTMLファイルをダウンロード</a>
+    </div>
+
+    <!-- iPhoneでのアプリ化（インストール）手順 -->
+    <div class="section-card">
+      <h2>📱 iPhoneにアプリとして入れる方法</h2>
+      <ul class="step-list">
+        <li><span class="step-num">STEP 1</span>上の<strong>「チャットを開く」</strong>をタップしてSafariで開きます。</li>
+        <li><span class="step-num">STEP 2</span>画面下の<strong>共有ボタン（□に↑）</strong>をタップします。</li>
+        <li><span class="step-num">STEP 3</span>メニューの<strong>「ホーム画面に追加」</strong>をタップすると、ホーム画面にアイコンが追加されます！</li>
+      </ul>
+    </div>
+
+    <!-- 搭載機能一覧 -->
+    <div class="section-card">
+      <h2>✨ できること</h2>
+      <div class="feature-grid">
+        <div class="feature-item">🔑 合言葉で部屋分け</div>
+        <div class="feature-item">🎨 3種類の着せ替え</div>
+        <div class="feature-item">✏️ お絵かき＆写真送信</div>
+        <div class="feature-item">😊 スタンプ＆反応</div>
+        <div class="feature-item">↩️ 引用返信＆ピン留め</div>
+        <div class="feature-item">⛩️ おみくじ＆じゃんけん</div>
+      </div>
+    </div>
+
+    <!-- 友達招待用QRコード -->
+    <div class="section-card">
+      <h2>📲 友達に教える（QRコード）</h2>
+      <p style="font-size:13px; color:#64748b; margin-bottom:10px;">このQRコードを友達のカメラで読み取ると、すぐ同じページを開けます。</p>
+      <div class="qr-box">
+        <img id="qr-img" src="" alt="QRコード">
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 your chat
+    </footer>
+  </div>
+
+  <script>
+    // アプリアイコン画像を自動生成して表示
+    (function() {
+      const c = document.createElement("canvas");
+      c.width = 180; c.height = 180;
+      const g = c.getContext("2d");
+      const grad = g.createLinearGradient(0, 0, 180, 180);
+      grad.addColorStop(0, "#3498db"); grad.addColorStop(1, "#2ecc71");
+      g.fillStyle = grad; g.fillRect(0, 0, 180, 180);
+      g.fillStyle = "#fff"; g.beginPath(); g.arc(90, 82, 52, 0, Math.PI * 2); g.fill();
+      g.beginPath(); g.moveTo(55, 115); g.lineTo(42, 142); g.lineTo(78, 126); g.fill();
+      g.fillStyle = "#3498db";
+      [68, 90, 112].forEach(x => { g.beginPath(); g.arc(x, 82, 7, 0, Math.PI * 2); g.fill(); });
+      document.getElementById("app-icon-img").src = c.toDataURL("image/png");
+    })();
+
+    // 現在のURLからQRコードを自動生成
+    const currentUrl = encodeURIComponent(window.location.href);
+    document.getElementById("qr-img").src = "https://qrserver.com" + currentUrl;
+  </script>
+</body>
+</html>
